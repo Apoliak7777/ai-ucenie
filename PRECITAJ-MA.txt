@@ -5,6 +5,10 @@ Obsah
 -----
 index.html          hlavná stránka (hero, odbory, priebeh, kto vás učí, cenník, otázky, rezervácia)
 ochrana-udajov.html podstránka, odkazuje sa na ňu z formulára a z pätičky
+nastavenie-ai/      podstránka Nastavenie AI pre firmu (aiucenie.online/nastavenie-ai/): balíky Štart 290 €,
+                    Firma 690 €, Na mieru od 1 290 €, kalkulačka rutiny a dopyt, ktorý klient odošle zo svojho
+                    mailu ako rezerváciu. Ceny sú v texte aj v skripte dole (BALIKY), meniť na oboch miestach.
+                    og.svg je zdroj obrázka na zdieľanie, og.png z neho (1200x630)
 404.html            stránka pre neexistujúce adresy (GitHub Pages ju berie sám)
 og-image.png        obrázok 1200x630 na zdieľanie odkazu
 og-image.svg        zdroj toho obrázka (uprav tu, PNG potom vyrenderuj znova:
