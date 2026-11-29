@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Zdroj obrázka na zdieľanie odkazu na /navody/chatgpt-claude-ceny-a-sluzby-firmy/. PNG (og.png) sa z neho renderuje v prehliadači (písma z ../../fonts). -->
+  <style>
+    @font-face{font-family:'IBM Plex Sans';font-weight:400 700;src:url('../../fonts/plex-sans-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF}
+    @font-face{font-family:'IBM Plex Sans';font-weight:400 700;src:url('../../fonts/plex-sans-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+    .s{font-family:'IBM Plex Sans','Segoe UI',sans-serif}
+  </style>
+
+  <rect width="1200" height="630" fill="#F3F4F1"/>
+
+  <!-- značka -->
+  <rect x="88" y="76" width="44" height="44" rx="10" fill="#121412"/>
+  <rect x="98" y="106" width="24" height="5" fill="#D6FF4B"/>
+  <text x="110" y="105" class="s" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">AI</text>
+  <text x="146" y="108" class="s" font-size="30" font-weight="600" fill="#121412" letter-spacing="-0.5">AI Učenie</text>
+  <text x="1112" y="108" class="s" font-size="25" font-weight="500" fill="#5E655F" text-anchor="end">Návod</text>
+
+  <!-- nadpis so zvýrazňovačom -->
+  <rect id="zvyraznenie" x="88" y="348.1" width="965.2" height="25.8" fill="#D6FF4B"/>
+  <text id="riadok1" x="84" y="270" class="s" font-size="91" font-weight="600" fill="#121412" letter-spacing="-3.2">Naučte ChatGPT a Claude</text>
+  <text id="riadok2" x="84" y="366.9" class="s" font-size="91" font-weight="600" fill="#121412" letter-spacing="-3.2">ceny a služby vašej firmy</text>
+
+  <text id="pod" x="88" y="444.9" class="s" font-size="29" font-weight="400" fill="#3A3F3B">Jeden dokument o firme a projekt, v ktorom ho má AI stále poruke.</text>
+
+  <!-- čas a adresa -->
+  <text id="cislo" x="88" y="560" class="s" font-size="64" font-weight="600" fill="#121412" letter-spacing="-2">20 min</text>
+  <text id="popis" x="302" y="553" class="s" font-size="25" font-weight="500" fill="#5E655F">presné kroky a hotové pokyny</text>
+  <text id="web" x="1112" y="553" class="s" font-size="25" font-weight="500" fill="#5E655F" text-anchor="end">aiucenie.online</text>
+</svg>

@@ -9,6 +9,11 @@ nastavenie-ai/      podstránka Nastavenie AI pre firmu (aiucenie.online/nastave
                     Firma 690 €, Na mieru od 1 290 €, kalkulačka rutiny a dopyt, ktorý klient odošle zo svojho
                     mailu ako rezerváciu. Ceny sú v texte aj v skripte dole (BALIKY), meniť na oboch miestach.
                     og.svg je zdroj obrázka na zdieľanie, og.png z neho (1200x630)
+navody/             časť Návody (aiucenie.online/navody/): zoznam návodov je navody/index.html, každý návod má vlastný
+                    priečinok navody/<nazov>/index.html. Spoločný vzhľad je v navody/navody.css, spoločný skript
+                    (prepínač ChatGPT / Claude, kopírovanie zadaní, obsah vľavo) v navody/navody.js. og.svg je zdroj
+                    obrázka na zdieľanie a og.png z neho (1200x630), zvlášť pre zoznam aj pre každý návod.
+                    Ako pridať ďalší návod, je nižšie v časti Návody
 404.html            stránka pre neexistujúce adresy (GitHub Pages ju berie sám)
 og-image.png        obrázok 1200x630 na zdieľanie odkazu
 og-image.svg        zdroj toho obrázka (uprav tu, PNG potom vyrenderuj znova:
@@ -19,7 +24,7 @@ fonts/              písma hostované tu (nie Google Fonts): IBM Plex Sans (plex
                     zmazať len na tvoj pokyn
 img/                náhľady troch certifikátov (kópia z repa Apoliak-CV-online, certifikaty/nahlady)
 robots.txt          povoľuje indexovanie, ochranu údajov drží mimo Googlu
-sitemap.xml         jedna adresa, pri zmene webu prepíš lastmod
+sitemap.xml         všetky adresy webu (hlavná stránka, nastavenie-ai, návody); pri zmene stránky prepíš jej lastmod
 .nojekyll           vypína Jekyll na GitHub Pages, nechať
 CNAME               doména pre GitHub Pages (aiucenie.online)
 
@@ -86,6 +91,32 @@ Obsadené termíny: OBSADENE je ručný zoznam, po každej dohodnutej hodine tam
 "RRRR-MM-DD H:MM", inak ten čas widget ponúka ďalej.
 POZOR: keď ENDPOINT zapneš, doplň do ochrana-udajov.html do sekcie "Kde údaje sú",
 že formulár prechádza cez tú službu (je tam komentár).
+
+Návody
+------
+Každý návod má rovnakú stavbu: úvod s pásom faktov, čo získate, čo si pripraviť, postup po krokoch (časová os
+s časom každého kroku), zadanie na skopírovanie, časť „Keď to nevyjde“, zdroje s dátumom overenia, výzva na
+hodinu a na Nastavenie AI a odkazy na ďalšie návody.
+
+Nový návod:
+1. skopíruj priečinok niektorého návodu pod novým názvom (bez diakritiky a medzier, názov priečinka je adresa)
+2. prepíš texty, titulok, popis, canonical, og: a twitter: značky a obe štruktúrované dáta v hlavičke
+   (Article a BreadcrumbList); headline v Article musí byť rovnaký ako nadpis h1 a description ako meta popis
+3. kroky pre ChatGPT a pre Claude sú v dvojiciach blokov data-pre="chatgpt" a data-pre="claude"; prepínač nad
+   nimi prepne naraz celý návod, bez skriptu sú vidno oba bloky pod sebou. Adresa návodu s #claude na konci ho
+   otvorí rovno pre Claude
+4. zadanie na skopírovanie je <pre id="..."> a tlačidlo s data-kopiruj a tým istým id. V <pre> nepíš pevné
+   medzery (&nbsp;), skopírovali by sa do schránky; miesta na doplnenie daj do <span class="dopln">
+5. názvy tlačidiel píš presne podľa oficiálnej dokumentácie ChatGPT a Claude, nič z hlavy. V časti Zdroje uveď
+   odkazy na články, z ktorých si čerpal, a dátum, ku ktorému sú kroky overené
+6. súčet časov pri krokoch musí sedieť s časom v páse faktov, v zozname návodov aj na obrázku na zdieľanie
+7. pridaj návod do zoznamu v navody/index.html (aj do ItemList v hlavičke), do časti Ďalšie návody v ostatných
+   návodoch a do sitemap.xml
+8. za jednopísmenovými predložkami a spojkami a medzi číslom a jednotkou je v texte pevná medzera (&nbsp;)
+
+Keď ChatGPT alebo Claude zmenia tlačidlá, oprav krok, prepíš dátum Overené v páse faktov a v časti Zdroje,
+dateModified a article:modified_time v hlavičke a lastmod v sitemap.xml.
+Návody nič neukladajú do prehliadača a nenačítavajú nič z cudzích serverov, odkazy na zdroje sú obyčajné odkazy.
 
 Čo ešte zostáva dorobiť
 -----------------------
