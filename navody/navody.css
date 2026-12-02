@@ -264,6 +264,8 @@ strong,b{font-weight:600}
 .tab2 tbody th{color:var(--ink);font-weight:500;width:46%}
 .tab2 td{color:var(--ink)}
 .tab2 td span{font-family:var(--mono);font-size:.9rem}
+/* tabuľka s tromi stĺpcami (časť a dve možnosti vedľa seba); na mobile platí to isté ako pri dvoch */
+@media (min-width:521px){.tab2--tri tbody th{width:26%}.tab2--tri td{width:37%}}
 @media (max-width:520px){
   .tab2 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
   .tab2,.tab2 tbody,.tab2 tr,.tab2 th,.tab2 td{display:block;width:auto}
