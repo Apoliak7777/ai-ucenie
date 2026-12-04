@@ -14,6 +14,12 @@ navody/             časť Návody (aiucenie.online/navody/): zoznam návodov je
                     (prepínač ChatGPT / Claude, kopírovanie zadaní, obsah vľavo) v navody/navody.js. og.svg je zdroj
                     obrázka na zdieľanie a og.png z neho (1200x630), zvlášť pre zoznam aj pre každý návod.
                     Ako pridať ďalší návod, je nižšie v časti Návody
+ai-pre-uctovnikov/  podstránka AI pre účtovníkov a účtovné kancelárie (aiucenie.online/ai-pre-uctovnikov/): hodina
+                    25 €, tím 39 €, Nastavenie AI od 290 €, tabuľka Čo do AI nepatrí, otázky a dopyt. CSS a skript
+                    sú kópia z nastavenie-ai, ceny sú v texte, vo formulári (BALIKY) aj v JSON-LD, meniť na všetkých
+                    miestach. Dopyt chodí s predmetom „AI pre účtovnú kanceláriu: …“, podľa neho vidno, že prišiel
+                    z tejto stránky. Odkazuje na ňu panel Účtovníctvo na hlavnej stránke a pätičky. og.svg je zdroj
+                    obrázka na zdieľanie, og.png z neho (1200x630)
 404.html            stránka pre neexistujúce adresy (GitHub Pages ju berie sám)
 og-image.png        obrázok 1200x630 na zdieľanie odkazu
 og-image.svg        zdroj toho obrázka (uprav tu, PNG potom vyrenderuj znova:
